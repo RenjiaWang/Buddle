@@ -1,0 +1,14 @@
+{
+  "name": "佛音 FoJin · 辅助修行",
+  "short_name": "佛音",
+  "description": "经藏诵读、禅语参悟、佛门故事、祖师传记、实修指导与佛学知识，每日随缘推荐。",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f3ea",
+  "theme_color": "#f7f3ea",
+  "lang": "zh-CN",
+  "orientation": "portrait",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
